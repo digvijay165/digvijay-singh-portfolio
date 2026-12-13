@@ -1,183 +1,221 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Digvijay Singh — Front-End Developer</title>
-  <meta name="description" content="Digvijay Singh — student and front-end developer from Kota, India. React, TypeScript, Node.js and Postgres apps, Smart India Hackathon 2026, and DSA in C++ and Java." />
-  <meta name="theme-color" content="#05070f" />
-  <meta property="og:title" content="Digvijay Singh — Front-End Developer" />
-  <meta property="og:description" content="Fast, friendly web apps: travel planners, 3D book readers, GST billing and civic-tech." />
+  <title>Digvijay Singh · AI &amp; Data Science student, web developer</title>
+  <meta name="description" content="Digvijay Singh is a B.Tech student in Artificial Intelligence and Data Science at Rajasthan Technical University, Kota, who builds full-stack web apps with React, Node.js and PostgreSQL." />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="Digvijay Singh · AI &amp; Data Science student, web developer" />
+  <meta property="og:description" content="B.Tech AI &amp; DS at RTU Kota. Travel planners, a 3D book reader, GST billing software and a Smart India Hackathon project." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://digvijay165.github.io/portfolio/" />
+  <meta property="og:url" content="https://digvijay165.github.io/digvijay-singh-portfolio/" />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/208164292?v=4" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <script>document.documentElement.classList.add("js"); try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
-  <script src="js/data.js"></script>
-  <script src="js/components.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body data-page="home" id="top">
-  <site-bg></site-bg>
-  <site-header></site-header>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
 
-  <main id="main">
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="#" class="brand" aria-label="Digvijay Singh, back to top">
+        <img src="assets/favicon.svg" alt="" width="28" height="28" />
+        <span>Digvijay Singh</span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Sections">
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
     <!-- Hero -->
     <section class="hero wrap">
-      <div class="hero__content">
-        <p class="chip" data-reveal><span class="pulse"></span> Open to internships · Kota, India</p>
-        <h1 class="hero__title">
-          <span class="hero__hi" data-reveal>Hi there, I'm</span>
-          <span class="line"><span class="split" data-scramble>Digvijay</span></span>
-          <span class="line"><span class="split gradient-text" style="--sd:.25s">Singh.</span></span>
-        </h1>
-        <p class="hero__role" data-reveal aria-label="Front-end developer">
-          <span class="mono">&gt;</span> <span id="typed"></span><span class="caret"></span>
+      <div class="hero__text">
+        <p class="status"><span class="dot" aria-hidden="true"></span>Looking for an internship</p>
+        <h1 class="hero__name">Digvijay<br />Singh</h1>
+        <p class="hero__lead">
+          I study Artificial Intelligence and Data Science at Rajasthan Technical University, Kota,
+          and I build web apps that solve small, real problems: billing for a local workshop,
+          a trip planner for the Himalayas, land records for Smart India Hackathon.
         </p>
-        <p class="hero__lead" data-reveal>
-          I turn everyday problems into <strong>fast, friendly web apps</strong>: a Himalayan travel planner,
-          a book reader with real 3D page turns, GST billing for a real workshop, and a land-records
-          portal for Smart India Hackathon 2026.
-        </p>
-        <div class="hero__cta" data-reveal>
-          <a href="projects.html" class="btn btn--primary magnetic"><span>Explore my work</span><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></a>
-          <a href="contact.html" class="btn btn--glass magnetic"><span>Let's talk</span></a>
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--solid">See my projects</a>
+          <a href="mailto:digvijaysingh5360@gmail.com" class="btn btn--line">Email me</a>
         </div>
-        <ul class="hero__social" data-reveal>
-          <li><a href="https://github.com/digvijay165" target="_blank" rel="noopener" aria-label="GitHub" data-tip="GitHub"><svg class="ico"><use href="assets/icons.svg#i-github"/></svg></a></li>
-          <li><a href="https://www.linkedin.com/in/digvijay-singh-a188b1382/" target="_blank" rel="noopener" aria-label="LinkedIn" data-tip="LinkedIn"><svg class="ico"><use href="assets/icons.svg#i-linkedin"/></svg></a></li>
-          <li><a href="https://leetcode.com/u/DIGVIJAY5360/" target="_blank" rel="noopener" aria-label="LeetCode" data-tip="LeetCode"><svg class="ico"><use href="assets/icons.svg#i-leetcode"/></svg></a></li>
-          <li><a href="https://www.instagram.com/digvijay.singh_" target="_blank" rel="noopener" aria-label="Instagram" data-tip="Instagram"><svg class="ico"><use href="assets/icons.svg#i-instagram"/></svg></a></li>
-          <li><a href="mailto:digvijaysingh5360@gmail.com" aria-label="Email" data-tip="Email"><svg class="ico"><use href="assets/icons.svg#i-mail"/></svg></a></li>
+      </div>
+
+      <figure class="hero__card">
+        <img class="hero__photo" src="https://avatars.githubusercontent.com/u/208164292?v=4" alt="Portrait of Digvijay Singh" width="460" height="460" />
+        <figcaption>
+          <dl class="facts">
+            <div><dt>Studying</dt><dd>B.Tech, AI &amp; Data Science</dd></div>
+            <div><dt>University</dt><dd>Rajasthan Technical University</dd></div>
+            <div><dt>Based in</dt><dd>Kota, Rajasthan</dd></div>
+          </dl>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Projects -->
+    <section id="work" class="section wrap" aria-labelledby="work-title">
+      <div class="section__head">
+        <h2 id="work-title">Projects</h2>
+        <p>Everything here is live. Open the app, or read the code on GitHub.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <a class="project__shot" href="https://himvoya-travel-planner.onrender.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/projects/himvoya.webp" alt="" width="960" height="600" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <h3>Himvoya</h3>
+            <p>A travel planner for India with 106 destination guides, maps, live weather and a day-by-day trip builder.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Express</li><li>SQLite</li></ul>
+            <p class="links"><a href="https://himvoya-travel-planner.onrender.com/" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/himvoya-travel-planner" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__shot" href="https://terra-trust.onrender.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/projects/terra-trust.webp" alt="" width="960" height="600" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <h3>Terra Trust</h3>
+            <p>Our Smart India Hackathon 2026 prototype: search land records by khasra number, see the plot on a map and track applications, in English or Hindi.</p>
+            <ul class="tags"><li>React</li><li>JavaScript</li><li>Hackathon</li></ul>
+            <p class="links"><a href="https://terra-trust.onrender.com" target="_blank" rel="noopener">Open app</a><span class="muted">Code is private</span></p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__shot" href="https://digvijayy.pages.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/projects/forgeflow.webp" alt="" width="960" height="600" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <h3>ForgeFlow</h3>
+            <p>GST billing and stock software used by a machine-parts workshop. Type a part number, press Enter, and the price and tax fill in.</p>
+            <ul class="tags"><li>JavaScript</li><li>IndexedDB</li><li>Supabase</li></ul>
+            <p class="links"><a href="https://digvijayy.pages.dev" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/forgeflow" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__shot" href="https://shelfspace-u4i2.onrender.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/projects/shelfspace.webp" alt="" width="960" height="600" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <h3>Shelfspace</h3>
+            <p>A book library with a 3D page-turning reader and a community shelf where readers submit books for review.</p>
+            <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li></ul>
+            <p class="links"><a href="https://shelfspace-u4i2.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/Shelfspace" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__shot" href="https://little-lantern-cafe.resumeiq.workers.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/projects/little-lantern-cafe.webp" alt="" width="960" height="600" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <h3>Little Lantern Café</h3>
+            <p>A café website with order-ahead pickup slots and a staff dashboard for incoming orders and daily sales.</p>
+            <ul class="tags"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li></ul>
+            <p class="links"><a href="https://little-lantern-cafe.resumeiq.workers.dev" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/little-lantern-cafe" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__shot" href="https://online-bookstore-and-reader-platform.onrender.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/projects/bookstore.webp" alt="" width="960" height="600" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <h3>Online Bookstore &amp; Reader</h3>
+            <p>A bookstore with 541 titles, 246 free classics you can read online, and two-step sign-in.</p>
+            <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>SQLite</li></ul>
+            <p class="links"><a href="https://online-bookstore-and-reader-platform.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/Online-bookstore-and-reader-platform" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="small-head">Smaller builds</h3>
+      <ul class="minor">
+        <li><a href="https://github.com/digvijay165/mosaic-market" target="_blank" rel="noopener"><strong>Mosaic Market</strong><span>React storefront with search, filters and a cart (code)</span></a></li>
+        <li><a href="https://pulse-player-0rdw.onrender.com/" target="_blank" rel="noopener"><strong>Pulse Player</strong><span>Music player on the iTunes Search API</span></a></li>
+        <li><a href="https://digvijay165.github.io/rewear-wardrobe-stylist/" target="_blank" rel="noopener"><strong>Rewear</strong><span>Plan outfits from clothes you already own</span></a></li>
+        <li><a href="https://calculator-7rgb.onrender.com" target="_blank" rel="noopener"><strong>Calcu</strong><span>Scientific calculator with history and themes</span></a></li>
+      </ul>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--tint" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div class="about__text">
+          <h2 id="about-title">About</h2>
+          <p>I'm an engineering student from Kota. My degree is in Artificial Intelligence and Data Science, and most of my free time goes into building things people around me can actually use.</p>
+          <p>I work across the stack with React, TypeScript, Node.js and PostgreSQL, write Python for data work and automation, and practise data structures and algorithms in C++ and Java on LeetCode.</p>
+          <p>Right now I'm looking for an internship in web development, data science or machine learning.</p>
+        </div>
+
+        <ol class="timeline" aria-label="Milestones">
+          <li><span class="when">2025</span><p>Started shipping small browser tools on GitHub, then moved to React apps deployed on Vercel and Render.</p></li>
+          <li><span class="when">2025</span><p>Built ForgeFlow, billing software now used by a real machine-parts workshop.</p></li>
+          <li><span class="when">2026</span><p>Prototyped Terra Trust for Smart India Hackathon 2026.</p></li>
+          <li><span class="when">2026</span><p>Moved into full-stack work with databases, sign-in and Docker.</p></li>
+          <li><span class="when">Now</span><p>Learning machine learning and going deeper into TypeScript.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section wrap" aria-labelledby="skills-title">
+      <div class="section__head">
+        <h2 id="skills-title">Skills</h2>
+        <p>The tools I've used in the projects above.</p>
+      </div>
+      <div class="skills">
+        <div><h3>Languages</h3><p>Python, JavaScript, TypeScript, C++, Java, SQL</p></div>
+        <div><h3>Front end</h3><p>React, HTML, CSS, Tailwind, Bootstrap</p></div>
+        <div><h3>Back end</h3><p>Node.js, Express, Django, Flask, REST APIs</p></div>
+        <div><h3>Data &amp; AI</h3><p>Python, OpenCV, web scraping, Selenium</p></div>
+        <div><h3>Databases</h3><p>PostgreSQL, SQLite, Supabase, IndexedDB</p></div>
+        <div><h3>Tools</h3><p>Git, GitHub, Docker, Vercel, Render</p></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Let's work together</h2>
+        <p class="contact__lead">Hiring an intern, or putting a hackathon team together? Email is the quickest way to reach me. I usually reply within a day.</p>
+        <div class="contact__mail">
+          <a href="mailto:digvijaysingh5360@gmail.com" class="mail">digvijaysingh5360@gmail.com</a>
+          <button class="copy" type="button" data-copy="digvijaysingh5360@gmail.com">Copy email</button>
+        </div>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/digvijay-singh-a188b1382/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/digvijay165" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://leetcode.com/u/DIGVIJAY5360/" target="_blank" rel="noopener">LeetCode</a></li>
+          <li><a href="https://www.instagram.com/digvijay.singh_" target="_blank" rel="noopener">Instagram</a></li>
         </ul>
       </div>
-
-      <div class="hero__visual" data-reveal="zoom">
-        <div class="orbit">
-          <div class="orbit__ring orbit__ring--outer">
-            <span class="orb" style="--a:0deg"><img src="https://skillicons.dev/icons?i=react" alt="React" /></span>
-            <span class="orb" style="--a:72deg"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></span>
-            <span class="orb" style="--a:144deg"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" /></span>
-            <span class="orb" style="--a:216deg"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" /></span>
-            <span class="orb" style="--a:288deg"><img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" /></span>
-          </div>
-          <div class="orbit__ring orbit__ring--inner">
-            <span class="orb" style="--a:30deg"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></span>
-            <span class="orb" style="--a:150deg"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" /></span>
-            <span class="orb" style="--a:270deg"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" /></span>
-          </div>
-          <div class="avatar">
-            <div class="avatar__ring"></div>
-            <img src="https://avatars.githubusercontent.com/u/208164292?v=4" alt="Digvijay Singh" width="220" height="220" />
-          </div>
-        </div>
-        <a href="code.html" class="float-card glass float-card--a" data-tilt>
-          <span class="float-card__icon" style="--c:#ffa116"><svg class="ico"><use href="assets/icons.svg#i-leetcode"/></svg></span>
-          <span><b data-count="56" data-lc="total">0</b><small>LeetCode solved</small></span>
-        </a>
-        <a href="projects.html" class="float-card glass float-card--b" data-tilt>
-          <span class="float-card__icon" style="--c:#22d3ee"><svg class="ico"><use href="assets/icons.svg#i-grid"/></svg></span>
-          <span><b data-count="11" data-project-total>0</b><small>Projects shipped</small></span>
-        </a>
-        <a href="project.html?p=terra-trust" class="float-card glass float-card--c" data-tilt>
-          <span class="float-card__icon" style="--c:#ff5fa2"><svg class="ico"><use href="assets/icons.svg#i-star"/></svg></span>
-          <span><b>SIH '26</b><small>Hackathon build</small></span>
-        </a>
-      </div>
-
-      <a href="#hub" class="scroll-cue" aria-label="Scroll down">
-        <span class="scroll-cue__mouse"><i></i></span>
-        <span>Scroll</span>
-      </a>
     </section>
-
-    <!-- Hub: a map of the site, one card per page -->
-    <section class="section wrap" id="hub">
-      <header class="section__head">
-        <p class="eyebrow" data-reveal>Explore</p>
-        <h2 class="section__title" data-reveal>Six pages,<br /><span class="gradient-text">all connected.</span></h2>
-        <p class="section__lead" data-reveal>Each page has its own story and links into the others: the journey points to projects, skills point to the projects that use them, and every path ends at a conversation.</p>
-      </header>
-
-      <div class="hub" id="hubGrid">
-        <svg class="hub__links" id="hubLinks" aria-hidden="true">
-          <defs>
-            <linearGradient id="hubGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="600">
-              <stop offset="0" stop-color="#22d3ee" /><stop offset=".5" stop-color="#7c5cff" /><stop offset="1" stop-color="#ff5fa2" />
-            </linearGradient>
-          </defs>
-        </svg>
-
-        <a href="about.html" class="card glass hub-card hub-card--about" data-reveal data-spot data-node>
-          <div class="hub-card__top"><span class="hub-card__num">01 / About</span><span class="hub-card__go"><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span></div>
-          <h3>Student by day, builder by night</h3>
-          <p>Who I am, where I'm based and what I'm working on right now.</p>
-          <span class="link-arrow"><span>Meet me</span><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span>
-        </a>
-
-        <a href="journey.html" class="card glass hub-card hub-card--journey" data-reveal data-spot data-node>
-          <div class="hub-card__top"><span class="hub-card__num">02 / Journey</span><span class="hub-card__go"><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span></div>
-          <h3>Every project led to the next</h3>
-          <p>From a calculator in 2025 to a workshop's billing app and Smart India Hackathon.</p>
-          <span class="link-arrow"><span>Follow the timeline</span><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span>
-        </a>
-
-        <a href="skills.html" class="card glass hub-card hub-card--skills" data-reveal data-spot data-node>
-          <div class="hub-card__top"><span class="hub-card__num">03 / Skills</span><span class="hub-card__go"><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span></div>
-          <h3>End-to-end stack</h3>
-          <div class="mini-icons">
-            <img src="https://skillicons.dev/icons?i=react" alt="React" loading="lazy" />
-            <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" loading="lazy" />
-            <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" loading="lazy" />
-            <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" loading="lazy" />
-            <img src="https://skillicons.dev/icons?i=docker" alt="Docker" loading="lazy" />
-            <img src="https://skillicons.dev/icons?i=cpp" alt="C++" loading="lazy" />
-          </div>
-          <span class="link-arrow"><span>See the stack</span><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span>
-        </a>
-
-        <a href="projects.html" class="card glass hub-card hub-card--projects" data-reveal data-spot data-node>
-          <div class="hub-card__top"><span class="hub-card__num">04 / Projects</span><span class="hub-card__go"><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span></div>
-          <h3><span data-count="11" data-project-total>11</span> projects, all live</h3>
-          <p>Travel planners, a 3D book reader, café ordering, GST billing and civic-tech. Each one has its own page.</p>
-          <div class="stack-preview" aria-hidden="true">
-            <img src="assets/projects/shelfspace.webp" alt="" loading="lazy" />
-            <img src="assets/projects/little-lantern-cafe.webp" alt="" loading="lazy" />
-            <img src="assets/projects/himvoya.webp" alt="" loading="lazy" />
-          </div>
-          <span class="link-arrow"><span>Browse all projects</span><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span>
-        </a>
-
-        <a href="code.html" class="card glass hub-card hub-card--code" data-reveal data-spot data-node>
-          <div class="hub-card__top"><span class="hub-card__num">05 / Code</span><span class="hub-card__go"><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span></div>
-          <h3>Live stats</h3>
-          <div class="mini-ring">
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <circle cx="32" cy="32" r="26" stroke="var(--stroke)" />
-              <circle cx="32" cy="32" r="26" stroke="url(#hubGrad)" stroke-dasharray="120 164" stroke-linecap="round" />
-            </svg>
-            <div><b data-count="56" data-lc="total">0</b><span class="muted">LeetCode solved</span></div>
-          </div>
-          <span class="link-arrow"><span>GitHub &amp; LeetCode</span><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span>
-        </a>
-
-        <a href="contact.html" class="card glass hub-card hub-card--contact" data-reveal data-spot data-node>
-          <div class="hub-card__top"><span class="hub-card__num">06 / Contact</span><span class="hub-card__go"><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span></div>
-          <h3>Let's build it</h3>
-          <p>Internships, freelance and hackathon teams. I reply within a day.</p>
-          <span class="link-arrow"><span>Say hello</span><svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></span>
-        </a>
-      </div>
-    </section>
-
-    <div class="wrap"><page-bridge></page-bridge></div>
   </main>
 
-  <site-footer></site-footer>
-  <command-palette></command-palette>
-  <script src="js/main.js" defer></script>
+  <footer class="foot wrap">
+    <p>© <span id="year">2026</span> Digvijay Singh</p>
+    <a href="#">Back to top</a>
+  </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
