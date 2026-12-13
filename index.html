@@ -17,8 +17,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
+  <div class="progress" aria-hidden="true"></div>
   <a class="skip" href="#work">Skip to projects</a>
 
   <header class="top">
@@ -42,7 +44,9 @@
     <section class="hero wrap">
       <div class="hero__text">
         <p class="status"><span class="dot" aria-hidden="true"></span>Looking for an internship</p>
-        <h1 class="hero__name">Digvijay<br />Singh</h1>
+        <h1 class="hero__name" aria-label="Digvijay Singh"><span class="ln">Digvijay</span><span class="ln">Singh</span></h1>
+        <p class="hero__role">AI &amp; Data Science student who builds
+          <span class="rotator" aria-live="off"><span class="rotator__word">web apps</span></span></p>
         <p class="hero__lead">
           I study Artificial Intelligence and Data Science at Rajasthan Technical University, Kota,
           and I build web apps that solve small, real problems: billing for a local workshop,
