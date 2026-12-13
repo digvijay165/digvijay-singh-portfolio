@@ -4,16 +4,22 @@ Personal portfolio of Digvijay Singh, B.Tech student in Artificial Intelligence 
 
 **Live site:** https://digvijay165.github.io/digvijay-singh-portfolio/
 
-## What's on it
+## Pages
 
-- **Projects:** Himvoya, Terra Trust (Smart India Hackathon 2026), ForgeFlow, Shelfspace, Little Lantern Café, an online bookstore, and smaller builds
-- **About:** education, a short timeline, and what I'm looking for
-- **Skills:** languages, web, data and AI, databases and tools
-- **Contact:** email, LinkedIn, GitHub, LeetCode
+| Page | What's on it |
+| --- | --- |
+| Home | Intro, moving tech strip, four selected projects, GitHub numbers |
+| Projects | All eight live apps: ResumeIQ, NyayMitra, Himvoya, ForgeFlow, Terra Trust (SIH 2026), Little Lantern Café, Shelfspace, Online Bookstore |
+| GitHub | Stats, language split and every public repository, filterable by topic |
+| About | Bio, education at RTU, timeline and skills |
+| Contact | Email, socials and common questions |
 
 ## Built with
 
-Plain HTML, CSS and a few lines of JavaScript. No framework and no build step.
+Plain HTML, CSS and JavaScript. No framework and no build step.
+
+- Letter-by-letter titles, scroll reveals, counting numbers, a drawing timeline, 3D tilt on screenshots and smooth page-to-page transitions
+- Repository data lives in `repos.js` (taken from GitHub); edit it to add new repos
 
 - Type: [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) for headings, [DM Sans](https://fonts.google.com/specimen/DM+Sans) for text
 - Light and dark themes follow your system setting
@@ -30,9 +36,14 @@ Then open http://localhost:8000.
 ## Files
 
 ```
-index.html        the whole site
+index.html        home
+projects.html     all projects
+github.html       repositories
+about.html        about, education, skills
+contact.html      contact and questions
 style.css         styles
-main.js           mobile menu, copy-email button
+main.js           menu, repositories, animations
+repos.js          repository data from GitHub
 404.html          not-found page for GitHub Pages
 assets/           favicon and project screenshots
 ```

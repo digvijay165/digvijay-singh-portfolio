@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Digvijay Singh · AI &amp; Data Science student, web developer</title>
-  <meta name="description" content="Digvijay Singh is a B.Tech student in Artificial Intelligence and Data Science at Rajasthan Technical University, Kota, who builds full-stack web apps with React, Node.js and PostgreSQL." />
+  <meta name="description" content="Digvijay Singh is a B.Tech student in Artificial Intelligence and Data Science at Rajasthan Technical University, Kota, who builds full-stack web apps." />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)" />
   <meta property="og:title" content="Digvijay Singh · AI &amp; Data Science student, web developer" />
@@ -21,25 +21,25 @@
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
-  <a class="skip" href="#work">Skip to projects</a>
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="top">
     <div class="wrap top__inner">
-      <a href="#" class="brand" aria-label="Digvijay Singh, back to top">
+      <a href="index.html" class="brand" aria-label="Digvijay Singh, home">
         <img src="assets/favicon.svg" alt="" width="28" height="28" />
         <span>Digvijay Singh</span>
       </a>
       <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-      <nav id="nav" class="nav" aria-label="Sections">
-        <a href="#work">Projects</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact" class="nav__cta">Contact</a>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="projects.html">Projects</a>
+        <a href="github.html">GitHub</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav__cta">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero -->
     <section class="hero wrap">
       <div class="hero__text">
@@ -49,11 +49,11 @@
           <span class="rotator" aria-live="off"><span class="rotator__word">web apps</span></span></p>
         <p class="hero__lead">
           I study Artificial Intelligence and Data Science at Rajasthan Technical University, Kota,
-          and I build web apps that solve small, real problems: billing for a local workshop,
-          a trip planner for the Himalayas, land records for Smart India Hackathon.
+          and I build apps that solve small, real problems: a resume checker for students,
+          legal help in 10 Indian languages, billing for a local workshop and a trip planner for the Himalayas.
         </p>
         <div class="hero__actions">
-          <a href="#work" class="btn btn--solid">See my projects</a>
+          <a href="projects.html" class="btn btn--solid">See my projects</a>
           <a href="mailto:digvijaysingh5360@gmail.com" class="btn btn--line">Email me</a>
         </div>
       </div>
@@ -70,134 +70,88 @@
       </figure>
     </section>
 
-    <!-- Projects -->
-    <section id="work" class="section wrap" aria-labelledby="work-title">
-      <div class="section__head">
-        <h2 id="work-title">Projects</h2>
-        <p>Everything here is live. Open the app, or read the code on GitHub.</p>
+    <!-- Tech strip -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Python</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>OpenCV</span><span>Django</span><span>Cloudflare Workers</span><span>Java</span><span>C++</span><span>Three.js</span><span>Docker</span>
+        <span>Python</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>OpenCV</span><span>Django</span><span>Cloudflare Workers</span><span>Java</span><span>C++</span><span>Three.js</span><span>Docker</span>
       </div>
+    </div>
 
+    <!-- Featured projects -->
+    <section class="section wrap" aria-labelledby="work-title">
+      <div class="section__head">
+        <h2 id="work-title">Selected projects</h2>
+        <p>Four of the apps I've shipped. Each one is live and free to use.</p>
+      </div>
       <div class="projects">
+        <article class="project">
+          <a class="project__shot" href="https://resume-analyzer.resumeiq.workers.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/projects/resumeiq.webp" alt="" width="960" height="600" loading="lazy" /><span class="project__badge">New</span>
+          </a>
+          <div class="project__body">
+            <h3>ResumeIQ</h3>
+            <p>A free resume maker and checker for students. It scores your resume out of 100, matches it to job skills and gives simple tips and a learning plan. Your file never leaves your device.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>NLP</li><li>Cloudflare Workers</li></ul>
+            <p class="links"><a href="https://resume-analyzer.resumeiq.workers.dev" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/resumeiq" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project__shot" href="https://nyaymitra.resumeiq.workers.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/projects/nyaymitra.webp" alt="" width="960" height="600" loading="lazy" /><span class="project__badge">New</span>
+          </a>
+          <div class="project__body">
+            <h3>NyayMitra</h3>
+            <p>Free legal help for India: certificates, affidavits, stamp duty, notaries and legal aid, explained step by step in 10 Indian languages, with voice questions.</p>
+            <ul class="tags"><li>JavaScript</li><li>Three.js</li><li>GSAP</li><li>10 languages</li></ul>
+            <p class="links"><a href="https://nyaymitra.resumeiq.workers.dev" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/nyaymitra" target="_blank" rel="noopener">Code</a></p>
+          </div>
+        </article>
         <article class="project">
           <a class="project__shot" href="https://himvoya-travel-planner.onrender.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
             <img src="assets/projects/himvoya.webp" alt="" width="960" height="600" loading="lazy" />
           </a>
           <div class="project__body">
             <h3>Himvoya</h3>
-            <p>A travel planner for India with 106 destination guides, maps, live weather and a day-by-day trip builder.</p>
+            <p>A travel planner for India with 106 destination guides, 30 Himalayan treks, 800+ verified photos, maps, live weather and a day-by-day trip builder.</p>
             <ul class="tags"><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Express</li><li>SQLite</li></ul>
             <p class="links"><a href="https://himvoya-travel-planner.onrender.com/" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/himvoya-travel-planner" target="_blank" rel="noopener">Code</a></p>
           </div>
         </article>
-
-        <article class="project">
-          <a class="project__shot" href="https://terra-trust.onrender.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-            <img src="assets/projects/terra-trust.webp" alt="" width="960" height="600" loading="lazy" />
-          </a>
-          <div class="project__body">
-            <h3>Terra Trust</h3>
-            <p>Our Smart India Hackathon 2026 prototype: search land records by khasra number, see the plot on a map and track applications, in English or Hindi.</p>
-            <ul class="tags"><li>React</li><li>JavaScript</li><li>Hackathon</li></ul>
-            <p class="links"><a href="https://terra-trust.onrender.com" target="_blank" rel="noopener">Open app</a><span class="muted">Code is private</span></p>
-          </div>
-        </article>
-
         <article class="project">
           <a class="project__shot" href="https://digvijayy.pages.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-            <img src="assets/projects/forgeflow.webp" alt="" width="960" height="600" loading="lazy" />
+            <img src="assets/projects/forgeflow.webp" alt="" width="960" height="600" loading="lazy" /><span class="project__badge">In use</span>
           </a>
           <div class="project__body">
             <h3>ForgeFlow</h3>
-            <p>GST billing and stock software used by a machine-parts workshop. Type a part number, press Enter, and the price and tax fill in.</p>
-            <ul class="tags"><li>JavaScript</li><li>IndexedDB</li><li>Supabase</li></ul>
+            <p>Billing software used by a real machine-parts workshop. GST or non-GST bills, part search with quantity, and it keeps working offline.</p>
+            <ul class="tags"><li>JavaScript</li><li>Cloudflare D1</li><li>Supabase Auth</li><li>PWA</li></ul>
             <p class="links"><a href="https://digvijayy.pages.dev" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/forgeflow" target="_blank" rel="noopener">Code</a></p>
           </div>
         </article>
-
-        <article class="project">
-          <a class="project__shot" href="https://shelfspace-u4i2.onrender.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-            <img src="assets/projects/shelfspace.webp" alt="" width="960" height="600" loading="lazy" />
-          </a>
-          <div class="project__body">
-            <h3>Shelfspace</h3>
-            <p>A book library with a 3D page-turning reader and a community shelf where readers submit books for review.</p>
-            <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li></ul>
-            <p class="links"><a href="https://shelfspace-u4i2.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/Shelfspace" target="_blank" rel="noopener">Code</a></p>
-          </div>
-        </article>
-
-        <article class="project">
-          <a class="project__shot" href="https://little-lantern-cafe.resumeiq.workers.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-            <img src="assets/projects/little-lantern-cafe.webp" alt="" width="960" height="600" loading="lazy" />
-          </a>
-          <div class="project__body">
-            <h3>Little Lantern Café</h3>
-            <p>A café website with order-ahead pickup slots and a staff dashboard for incoming orders and daily sales.</p>
-            <ul class="tags"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li></ul>
-            <p class="links"><a href="https://little-lantern-cafe.resumeiq.workers.dev" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/little-lantern-cafe" target="_blank" rel="noopener">Code</a></p>
-          </div>
-        </article>
-
-        <article class="project">
-          <a class="project__shot" href="https://online-bookstore-and-reader-platform.onrender.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-            <img src="assets/projects/bookstore.webp" alt="" width="960" height="600" loading="lazy" />
-          </a>
-          <div class="project__body">
-            <h3>Online Bookstore &amp; Reader</h3>
-            <p>A bookstore with 541 titles, 246 free classics you can read online, and two-step sign-in.</p>
-            <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>SQLite</li></ul>
-            <p class="links"><a href="https://online-bookstore-and-reader-platform.onrender.com" target="_blank" rel="noopener">Open app</a><a href="https://github.com/digvijay165/Online-bookstore-and-reader-platform" target="_blank" rel="noopener">Code</a></p>
-          </div>
-        </article>
       </div>
-
-      <h3 class="small-head">Smaller builds</h3>
-      <ul class="minor">
-        <li><a href="https://github.com/digvijay165/mosaic-market" target="_blank" rel="noopener"><strong>Mosaic Market</strong><span>React storefront with search, filters and a cart (code)</span></a></li>
-        <li><a href="https://pulse-player-0rdw.onrender.com/" target="_blank" rel="noopener"><strong>Pulse Player</strong><span>Music player on the iTunes Search API</span></a></li>
-        <li><a href="https://digvijay165.github.io/rewear-wardrobe-stylist/" target="_blank" rel="noopener"><strong>Rewear</strong><span>Plan outfits from clothes you already own</span></a></li>
-        <li><a href="https://calculator-7rgb.onrender.com" target="_blank" rel="noopener"><strong>Calcu</strong><span>Scientific calculator with history and themes</span></a></li>
-      </ul>
+      <p class="more"><a class="btn btn--solid" href="projects.html">See all 8 projects</a></p>
     </section>
 
-    <!-- About -->
-    <section id="about" class="section section--tint" aria-labelledby="about-title">
-      <div class="wrap about">
-        <div class="about__text">
-          <h2 id="about-title">About</h2>
-          <p>I'm an engineering student from Kota. My degree is in Artificial Intelligence and Data Science, and most of my free time goes into building things people around me can actually use.</p>
-          <p>I work across the stack with React, TypeScript, Node.js and PostgreSQL, write Python for data work and automation, and practise data structures and algorithms in C++ and Java on LeetCode.</p>
-          <p>Right now I'm looking for an internship in web development, data science or machine learning.</p>
+    <!-- GitHub teaser -->
+    <section class="section section--dark" aria-labelledby="gh-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="gh-title">Building in public</h2>
+          <p>From first Python programs to full-stack apps, almost everything I write is on GitHub.</p>
         </div>
-
-        <ol class="timeline" aria-label="Milestones">
-          <li><span class="when">2025</span><p>Started shipping small browser tools on GitHub, then moved to React apps deployed on Vercel and Render.</p></li>
-          <li><span class="when">2025</span><p>Built ForgeFlow, billing software now used by a real machine-parts workshop.</p></li>
-          <li><span class="when">2026</span><p>Prototyped Terra Trust for Smart India Hackathon 2026.</p></li>
-          <li><span class="when">2026</span><p>Moved into full-stack work with databases, sign-in and Docker.</p></li>
-          <li><span class="when">Now</span><p>Learning machine learning and going deeper into TypeScript.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="section wrap" aria-labelledby="skills-title">
-      <div class="section__head">
-        <h2 id="skills-title">Skills</h2>
-        <p>The tools I've used in the projects above.</p>
-      </div>
-      <div class="skills">
-        <div><h3>Languages</h3><p>Python, JavaScript, TypeScript, C++, Java, SQL</p></div>
-        <div><h3>Front end</h3><p>React, HTML, CSS, Tailwind, Bootstrap</p></div>
-        <div><h3>Back end</h3><p>Node.js, Express, Django, Flask, REST APIs</p></div>
-        <div><h3>Data &amp; AI</h3><p>Python, OpenCV, web scraping, Selenium</p></div>
-        <div><h3>Databases</h3><p>PostgreSQL, SQLite, Supabase, IndexedDB</p></div>
-        <div><h3>Tools</h3><p>Git, GitHub, Docker, Vercel, Render</p></div>
+        <dl class="stats">
+          <div><dt>Public repositories</dt><dd data-count="27">27</dd></div>
+          <div><dt>Live apps</dt><dd data-count="10" data-suffix="+">10+</dd></div>
+          <div><dt>Python projects</dt><dd data-count="9">9</dd></div>
+          <div><dt>Languages</dt><dd data-count="5">5</dd></div>
+        </dl>
+        <p class="more"><a class="btn btn--light" href="github.html">Browse my repositories</a></p>
       </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="contact" aria-labelledby="contact-title">
+    <section class="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <h2 id="contact-title">Let's work together</h2>
         <p class="contact__lead">Hiring an intern, or putting a hackathon team together? Email is the quickest way to reach me. I usually reply within a day.</p>
@@ -217,9 +171,10 @@
 
   <footer class="foot wrap">
     <p>© <span id="year">2026</span> Digvijay Singh</p>
-    <a href="#">Back to top</a>
+    <nav class="foot__nav" aria-label="Footer">
+      <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="github.html">GitHub</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
   </footer>
-
   <script src="main.js" defer></script>
 </body>
 </html>
