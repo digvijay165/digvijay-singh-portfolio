@@ -1,6 +1,60 @@
-/* Repository data, taken from github.com/digvijay165 on 2026-12-13.
+/* Repository data, taken from github.com/digvijay165 on 2026-12-27.
    To refresh: update this list (gh repo list digvijay165 --json ...). */
 window.REPOS = [
+ {
+  "name": "bookstore-reader-cloudflare",
+  "desc": "Online bookstore with a free e-reader for classics and comics. Express and SQLite on Cloudflare Workers.",
+  "lang": "JavaScript",
+  "cat": "web",
+  "url": "https://github.com/digvijay165/bookstore-reader-cloudflare",
+  "live": "https://bookstore-reader.resumeiq.workers.dev",
+  "updated": "2026-12-25"
+ },
+ {
+  "name": "freelance-portfolio",
+  "desc": "Freelance portfolio: websites, online ordering and billing tools for small businesses.",
+  "lang": "JavaScript",
+  "cat": "web",
+  "url": "https://github.com/digvijay165/freelance-portfolio",
+  "live": "https://digvijay165.github.io/freelance-portfolio/",
+  "updated": "2026-12-25"
+ },
+ {
+  "name": "The-Java-Series",
+  "desc": "Systems built from scratch in plain Java: a Redis-compatible server, and more to come. No frameworks, real tests and benchmarks.",
+  "lang": "Java",
+  "cat": "dsa",
+  "url": "https://github.com/digvijay165/The-Java-Series",
+  "live": null,
+  "updated": "2026-12-18"
+ },
+ {
+  "name": "The-CPP-Series",
+  "desc": "24 C++ programs from ten assignments: loops, strings, functions, classes, overloading, inheritance, destructors, exceptions, file handling, pointers and the STL.",
+  "lang": "C++",
+  "cat": "dsa",
+  "url": "https://github.com/digvijay165/The-CPP-Series",
+  "live": null,
+  "updated": "2026-12-18"
+ },
+ {
+  "name": "The-Python-Series",
+  "desc": "Nine Python projects in one place: basics, Tkinter, PostgreSQL, Flask, Django REST, web scraping, OpenCV, Selenium and a socket chat app.",
+  "lang": "Python",
+  "cat": "python",
+  "url": "https://github.com/digvijay165/The-Python-Series",
+  "live": null,
+  "updated": "2026-12-18"
+ },
+ {
+  "name": "himvoya",
+  "desc": "Plan India the scenic way: 92 hand-written guides, 30 Himalayan treks, live weather and a day-by-day trip planner. React, Cloudflare Workers and D1.",
+  "lang": "TypeScript",
+  "cat": "web",
+  "url": "https://github.com/digvijay165/himvoya",
+  "live": "https://himvoya.resumeiq.workers.dev",
+  "updated": "2026-12-18"
+ },
  {
   "name": "little-lantern-cafe",
   "desc": "Neighbourhood café website: photo menu, opening hours, map and order-ahead pickup with a staff board. React + Express on Cloudflare Workers, Neon Postgres.",
@@ -38,13 +92,13 @@ window.REPOS = [
   "updated": "2026-12-13"
  },
  {
-  "name": "rewear-wardrobe-stylist",
-  "desc": "Plan outfits and rediscover your wardrobe with Rewear.",
+  "name": "ai-human-assistant",
+  "desc": "AI assistant you talk to on a video call in Hindi or English: it fills web forms on a live screen and writes documents, always asking before submitting.",
   "lang": "JavaScript",
-  "cat": "web",
-  "url": "https://github.com/digvijay165/rewear-wardrobe-stylist",
-  "live": "https://digvijay165.github.io/rewear-wardrobe-stylist/",
-  "updated": "2026-11-14"
+  "cat": "python",
+  "url": "https://github.com/digvijay165/ai-human-assistant",
+  "live": null,
+  "updated": "2026-12-09"
  },
  {
   "name": "mosaic-market",
@@ -83,24 +137,6 @@ window.REPOS = [
   "updated": "2026-11-14"
  },
  {
-  "name": "java-projects",
-  "desc": "Systems built from scratch in plain Java: a Redis-compatible server, and more to come. No frameworks, real tests and benchmarks.",
-  "lang": "Java",
-  "cat": "dsa",
-  "url": "https://github.com/digvijay165/java-projects",
-  "live": null,
-  "updated": "2026-11-02"
- },
- {
-  "name": "cpp-assignments",
-  "desc": "24 C++ programs from ten assignments: loops, strings, functions, classes, overloading, inheritance, destructors, exceptions, file handling, pointers and the STL.",
-  "lang": "C++",
-  "cat": "dsa",
-  "url": "https://github.com/digvijay165/cpp-assignments",
-  "live": null,
-  "updated": "2026-11-02"
- },
- {
   "name": "Shelfspace",
   "desc": "A cozy book library with a 3D page-turning reader, paper sounds, and an admin-approved community shelf. No framework, no build step.",
   "lang": "JavaScript",
@@ -108,105 +144,6 @@ window.REPOS = [
   "url": "https://github.com/digvijay165/Shelfspace",
   "live": "https://shelfspace-woad.vercel.app",
   "updated": "2026-10-31"
- },
- {
-  "name": "python-chat-app",
-  "desc": "A two-window desktop chat app in Python: TCP sockets, a background listener thread and a shared Tkinter interface.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/python-chat-app",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "selenium-automation",
-  "desc": "Three Python scripts that drive Chrome with Selenium: a Google search, an Amazon product search and a Wikipedia article walk.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/selenium-automation",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "opencv-practicals",
-  "desc": "12 computer-vision practicals in Python with OpenCV, from reading and resizing an image to Canny edge detection and webcam capture.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/opencv-practicals",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "python-web-scraper",
-  "desc": "Scrapes book titles, prices and cover images from books.toscrape.com and compares each price to a target.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/python-web-scraper",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "django-rest-blog-api",
-  "desc": "A blog-post REST API built with Django and Django REST Framework: login, per-user ownership, search, date filters, ordering and pagination.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/django-rest-blog-api",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "flask-registration-form",
-  "desc": "A small Flask web app: fill in a registration form and see your details on a confirmation page.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/flask-registration-form",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "python-postgresql",
-  "desc": "Creating a database, a table and records in PostgreSQL from Python with psycopg2, using parameterized queries throughout.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/python-postgresql",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "tkinter-calculator",
-  "desc": "A desktop calculator in Python with a real window and clickable buttons, built with Tkinter.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/tkinter-calculator",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "python-basics",
-  "desc": "Ten small Python programs from my first five assignments: input and maths, if/else, loops, functions, files, dictionaries and list slicing.",
-  "lang": "Python",
-  "cat": "python",
-  "url": "https://github.com/digvijay165/python-basics",
-  "live": null,
-  "updated": "2026-10-26"
- },
- {
-  "name": "himvoya-travel-planner",
-  "desc": "India-first travel planner: 106 destination guides including 30 Himalayan and hill treks, 800+ verified photos, maps, live weather and a day-by-day trip planner. React, TypeScript, Express and SQLite.",
-  "lang": "TypeScript",
-  "cat": "web",
-  "url": "https://github.com/digvijay165/himvoya-travel-planner",
-  "live": "https://himvoya-travel-planner.onrender.com/",
-  "updated": "2026-10-25"
- },
- {
-  "name": "Online-bookstore-and-reader-platform",
-  "desc": "Online Bookstore and Reader Platform: Node.js + Express + SQLite bookstore with a free Reader Zone, community publishing, textbooks, comics, magazines and 2FA security.",
-  "lang": "JavaScript",
-  "cat": "web",
-  "url": "https://github.com/digvijay165/Online-bookstore-and-reader-platform",
-  "live": "https://online-bookstore-and-reader-platform.onrender.com",
-  "updated": "2026-10-25"
  }
 ];
-window.REPO_STATS = {"publicRepos": 27, "liveApps": 10};
+window.REPO_STATS = {"publicRepos": 18, "liveApps": 10};
