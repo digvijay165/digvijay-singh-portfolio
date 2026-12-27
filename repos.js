@@ -146,4 +146,4 @@ window.REPOS = [
   "updated": "2026-10-31"
  }
 ];
-window.REPO_STATS = {"publicRepos": 18, "liveApps": 10};
+window.REPO_STATS = {"publicRepos": 20, "liveApps": 10};
